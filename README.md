@@ -18,6 +18,7 @@ Custom app icons in **Papercraft**, Omarchy's flat, rounded, hard-shadowed icon 
 | `com.stremio.Stremio.svg.tpl` | Stremio — rounded diamond with a play button | Theme-aware: `icon_main` gradient + `icon_paper` play |
 | `com.discord.libdiscord.svg` | Discord Phoenix — controller face | **Static** brand orange-red (`#ff6a3d` → `#ff5f4a`), transparent eyes |
 | `figma-linux-next.svg` | Figma Linux Next — multicolor Figma mark | **Static** brand colors |
+| `dev.runtion.svg.tpl` | Runtion — N cube like Notion's, in red | Theme-aware: `icon_red` shaded toward `icon_contrast` |
 
 Theme-aware icons are `.svg.tpl` templates: Omarchy draws them on every theme change from the theme's icon roles (`icon_main`, `icon_main_end`, `icon_paper`, `icon_body`, `icon_edge`, `icon_shadow`, ...). The two static icons are intentional: brand colors that should not be tinted. OpenCode Dev keeps its blue mark by request while its frame still follows the theme.
 
@@ -29,7 +30,7 @@ Theme-aware icons are `.svg.tpl` templates: Omarchy draws them on every theme ch
 omarchy icons install https://github.com/wixisse/omarchy-papercraft-icons.git
 ```
 
-This clones the repo to `~/.config/omarchy/icons/papercraft`, overlays these 10 icons on top of the stock Papercraft set, selects Papercraft, and redraws the icons in the current theme. Update later with `omarchy icons update`.
+This clones the repo to `~/.config/omarchy/icons/papercraft`, overlays these icons on top of the stock Papercraft set, selects Papercraft, and redraws the icons in the current theme. Update later with `omarchy icons update`.
 
 > If you already have a hand-written `~/.config/omarchy/icons/papercraft` directory, Omarchy refuses to overwrite it. Use the manual install below instead, or move the directory aside first.
 
