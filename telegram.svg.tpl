@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <title>Telegram</title>
-  <desc>Telegram's paper plane on a dark rounded-square tile with a border and hard shadow, the plane in pale paper as the original's white.</desc>
+  <desc>Telegram's paper plane on a dark rounded-square tile with a border and hard shadow, the plane in the theme's main color.</desc>
   <defs>
     <linearGradient id="main" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="{{ icon_main }}"/>
@@ -12,7 +12,7 @@
     <!-- The square; one hard shadow, as Hype's slides. -->
     <rect x="76" y="76" width="360" height="360" rx="48" fill="{{ icon_shadow }}" transform="translate(0 8)"/>
     <rect x="76" y="76" width="360" height="360" rx="48" fill="{{ icon_body }}" stroke="{{ icon_edge }}" stroke-width="3"/>
-    <!-- The paper plane of the original mark, kept. -->
-    <use href="#plane" fill="{{ icon_paper }}" transform="translate(47.54 17.83) scale(18.865)"/>
+    <!-- The paper plane of the original mark, in the theme's main color. -->
+    <use href="#plane" fill="url(#main)" transform="translate(47.54 17.83) scale(18.865)"/>
   </g>
 </svg>

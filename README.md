@@ -13,7 +13,7 @@ Custom app icons in **Papercraft**, Omarchy's flat, rounded, hard-shadowed icon 
 | `omarchy-browser.svg.tpl` | Omarchy Browser — globe with an equator band | Theme-aware: `{{ red }}` → `{{ orange }}` with a `{{ bright_yellow }}` band |
 | `montop.svg.tpl` | Montop — activity tile with a pulse cutout | Theme-aware: `icon_main` gradient + `icon_body` pulse |
 | `zapfast.svg.tpl` | ZapFast — speech bubble with a lightning-bolt cutout | Theme-aware: `icon_main` gradient + `icon_body` bolt |
-| `telegram.svg.tpl` | Telegram — dark tile with a paper plane | Theme-aware: `icon_body` tile, `icon_edge` border, `icon_paper` plane |
+| `telegram.svg.tpl` | Telegram — tile with a paper plane | Theme-aware: `icon_body` tile, `icon_edge` border, `icon_main` gradient plane |
 | `nuvio.svg.tpl` | Nuvio — layered play mark | Theme-aware: `icon_main` gradient, `icon_body` inner play, `icon_paper` heart |
 | `com.stremio.Stremio.svg.tpl` | Stremio — rounded diamond with a play button | Theme-aware: `icon_main` gradient + `icon_paper` play |
 | `com.discord.libdiscord.svg` | Discord Phoenix — controller face | **Static** brand orange-red (`#ff6a3d` → `#ff5f4a`), transparent eyes |
