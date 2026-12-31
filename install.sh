@@ -59,6 +59,31 @@ for icon in "${icons[@]}"; do
 done
 echo "Installed ${#icons[@]} icons into $dest"
 
+# Launchers that look for raster PNGs before scalable SVGs (Switchblade does)
+# keep showing an old hicolor PNG even after Omarchy links the new icon set's
+# SVG. Move those stale copies aside so the rendered icon set wins. A real
+# (non-symlink) SVG in scalable/apps would also stop Omarchy creating its link,
+# so move it aside the same way.
+backup="$HOME/.local/state/omarchy/papercraft-icon-backups"
+for icon in "${icons[@]}"; do
+  name=$(basename -- "$icon")
+  name=${name%.tpl}
+  stem=${name%.svg}
+  link="$HOME/.local/share/icons/hicolor/scalable/apps/$name"
+  if [[ -f $link && ! -L $link ]]; then
+    mkdir -p "$backup/scalable/apps"
+    mv "$link" "$backup/scalable/apps/$name"
+  fi
+  for raster in "$HOME/.local/share/icons/hicolor"/*/apps/"$stem".png; do
+    rel=${raster#"$HOME/.local/share/icons/hicolor/"}
+    mkdir -p "$backup/$(dirname -- "$rel")"
+    mv "$raster" "$backup/$rel"
+  done
+done
+if [[ -d $backup ]]; then
+  echo "Moved shadowing hicolor rasters aside into $backup"
+fi
+
 if command -v omarchy-theme-set-icons >/dev/null 2>&1; then
   active=$(omarchy-icons-current --id 2>/dev/null || true)
   omarchy-theme-set-icons
